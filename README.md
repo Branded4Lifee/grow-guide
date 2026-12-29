@@ -4,7 +4,7 @@ A phone-first growing app that coaches you from setting up the space to trying y
 
 - **Coach:** 12 stages with steps, daily checks, and a "ready to move on?" test. Logs, photos, estimated dates.
 - **Strains:** about 22,000 entries, 1,809 of them matched to public lab tests, each with light, soil, fertilizer and mineral guidance.
-- **Problems:** 60 entries with pictures for shortages, pests, mold, plant sex and ripeness, plus a photo check.
+- **Problems:** 63 entries with pictures for shortages, pests, mold, plant sex, ripeness and seeds, plus a photo check.
 - **Guides:** growing, targeting THC, CBD, CBG and terpenes, solventless resin, dabbing, edibles, safety and gear.
 - **Science library:** live search of published research through Europe PMC.
 - **Tools:** worldwide outdoor calendar, edible dose, light, air and yield calculators, backup and restore.

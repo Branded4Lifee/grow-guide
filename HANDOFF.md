@@ -15,7 +15,7 @@ Static site. No build step, no accounts, no keys. Edit a file, push, done.
 | `sw.js` | Offline cache |
 | `tools/build_db.py` | Rebuilds `strains-db.txt` |
 
-**After any change, raise `V` in `sw.js`** (`gg-2` to `gg-3`), or phones keep the old version.
+**After any change, raise `V` in `sw.js`** (`gg-3` to `gg-4`), or phones keep the old version.
 
 ## Data
 
