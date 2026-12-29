@@ -67,7 +67,7 @@ for r in K:
 names = {k for k, _ in G}
 T = {'beta_myrcene':'myrcene','myrcene':'myrcene','d_limonene':'limonene','limonene':'limonene','beta_caryophyllene':'caryophyllene','caryophyllene':'caryophyllene','alpha_pinene':'pinene','beta_pinene':'pinene','terpinolene':'terpinolene','linalool':'linalool','alpha_humulene':'humulene','humulene':'humulene','ocimene':'ocimene','beta_ocimene':'ocimene','trans_ocimene':'ocimene','alpha_bisabolol':'bisabolol'}
 FL = re.compile(r'flower|bud', re.I); NF = re.compile(r'pre-?roll|infus|concentrat|extract|trim|shake|kief|edible|vape|oil|resin|rosin|joint|cartridge|hash|wax', re.I)
-L = collections.defaultdict(lambda: dict(t=[], tt=[], tp=collections.defaultdict(list))); seen = set(); used = 0
+L = collections.defaultdict(lambda: dict(t=[], cbd=[], cbg=[], tp=collections.defaultdict(list))); seen = set(); used = 0
 for f in sorted(glob.glob(f'{D}/lab/*.csv')):
     for r in csv.DictReader(open(f, encoding='utf-8', errors='replace')):
         pt = str(r.get('product_type') or '')
@@ -90,7 +90,11 @@ for f in sorted(glob.glob(f'{D}/lab/*.csv')):
         sid = r.get('sample_id') or r.get('lab_id') or ''
         key = (k, round(t,2), str(r.get('date_tested'))[:10], sid if len(sid) < 40 else '')
         if key in seen: continue
-        seen.add(key); used += 1; L[k]['t'].append(t); tot = collections.Counter()
+        seen.add(key); used += 1; L[k]['t'].append(t)
+        for n in ('cbd','cbg'):
+            x, y = get(n+'a'), get(n)
+            if x is not None or y is not None: L[k][n].append((x or 0)*.877 + (y or 0))
+        tot = collections.Counter()
         for c, n in T.items():
             v = get(c)
             if v and v < 6: tot[n] += v
@@ -110,7 +114,7 @@ for (k, auto), g in G.items():
     lab = ''; tps = ''
     if not auto and k in L and len(L[k]['t']) >= 5:
         v = sorted(L[k]['t']); n = len(v); nl += 1
-        lab = ','.join([str(n), f1(st.median(v)), f1(v[int(.1*(n-1))]), f1(v[int(.9*(n-1))])])
+        lab = ','.join([str(n), f1(st.median(v)), f1(v[int(.1*(n-1))]), f1(v[int(.9*(n-1))])] + [(f'{st.median(L[k][c]):.2f}' if len(L[k][c]) >= 5 else '') for c in ('cbd','cbg')])
         tp = {a: (st.median(b), len(b)) for a, b in L[k]['tp'].items() if len(b) >= 3}
         tps = ','.join(f'{a} {b:.2f}' for a, (b, _) in sorted(tp.items(), key=lambda z: -z[1][0])[:5] if b >= .02)
     sold = ','.join(t for t, _ in g['tp'].most_common(5))

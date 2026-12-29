@@ -4,8 +4,8 @@ A phone-first growing app that coaches you from setting up the space to trying y
 
 - **Coach:** 12 stages with steps, daily checks, and a "ready to move on?" test. Logs, photos, estimated dates.
 - **Strains:** about 22,000 entries, 1,809 of them matched to public lab tests, each with light, soil, fertilizer and mineral guidance.
-- **Problems:** 27 pictures for shortages, pests, mold, plant sex and ripeness.
-- **Guides:** growing, solventless resin, dabbing, edibles, safety and gear.
+- **Problems:** 60 entries with pictures for shortages, pests, mold, plant sex and ripeness, plus a photo check.
+- **Guides:** growing, targeting THC, CBD, CBG and terpenes, solventless resin, dabbing, edibles, safety and gear.
 - **Science library:** live search of published research through Europe PMC.
 - **Tools:** worldwide outdoor calendar, edible dose, light, air and yield calculators, backup and restore.
 
@@ -22,6 +22,7 @@ A phone-first growing app that coaches you from setting up the space to trying y
 - [Cannabis Intelligence Database by Shannon Goddard](https://github.com/Shannon-Goddard/ci-strains-pro), CC BY 4.0. Cleaned, merged and shortened.
 - [Kushy cannabis dataset](https://github.com/kushyapp/cannabis-dataset), MIT, copyright (c) 2016-present Kushy.
 - [Cannlytics cannabis_results](https://huggingface.co/datasets/cannlytics/cannabis_results), CC BY 4.0. Summarized by strain name.
+- [Cannabis Grow Diagnosis Dataset](https://github.com/SirVival87/cannabis-diagnose-dataset) by [PlantClue](https://plantclue.com), CC BY 4.0. Used to check problem coverage.
 - [Open-Meteo](https://open-meteo.com) weather, CC BY 4.0. [Europe PMC](https://europepmc.org) research search.
 
 For adults where home growing is legal. Educational, not medical advice.

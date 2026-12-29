@@ -118,7 +118,7 @@ window.COACH = [
     "Read the color|Clear = too early. Mostly cloudy = peak THC. Some amber = later, and often described as heavier.",
     "Pick your point|A good first target is mostly cloudy with 5–15% amber.",
     "Check top, middle and bottom|Tops ripen first. You can cut tops now and give the lower buds another week.",
-    "Decide on a flush|Trials haven't shown clear quality gains from flushing. Plain water at the end does no harm, but starving a plant for weeks does.",
+    "Decide on a flush|Plain water for the last 7–10 days is optional. In one trial it raised cannabinoids in two strains, lowered them in one, and didn't hurt yield. Starving a plant for longer does cost you.",
     "Prepare the dry space|Before you cut: dark, 60–65°F, 55–62% humidity, a gentle fan that never blows on the buds." ],
   daily:["Loupe check on 3 buds","Mold check on the biggest buds","Humidity check"],
   ready:["Resin heads are mostly cloudy with a little amber","Most hairs have darkened and curled in","The dry space is holding 60–65°F and 55–62% humidity"],
@@ -197,3 +197,25 @@ window.COACH = [
   ready:["You rated this grow","The rest is stored locked, dark and cool"],
   avoid:["Use while pregnant or breastfeeding","Mixing with alcohol, opioids or sedatives","Driving. Wait until well after the effects end"] }
 ];
+
+// Stage notes for specific soils. Shown in the Coach when a plant uses that soil.
+window.MIX = {
+  "":{ name:"Regular potting soil" },
+  ocean:{ name:"FoxFarm Ocean Forest", about:"Rich, pre-fertilized soil, usually around pH 6.3–6.8.", notes:{
+    setup:"Mix in about 1 part perlite to 4 parts soil, so it drains faster and holds more air. Get a small bag of a gentle seed mix too (FoxFarm Happy Frog or Light Warrior).",
+    germ:"Ocean Forest can burn sprouts. Start the seed in a gentle mix. For an autoflower, fill the final pot with Ocean Forest and make a cup-sized pocket of gentle mix in the middle for the seed.",
+    seedling:"Don't feed at all. Brown tips on the first leaves mean the soil is a bit strong: use plain water and wait. Move into Ocean Forest once it has 3–4 sets of leaves.",
+    veg:"Skip nutrients for the first 3–4 weeks after moving into Ocean Forest and use plain water at pH 6.3–6.8. Start feeding at quarter to half strength when the lower leaves begin to pale.",
+    flip:"The soil's own food is mostly used up by now. Start a bloom feed at half strength, or top-dress a dry bloom fertilizer.",
+    flower:"Feed every second watering and use plain water in between. Add Cal-Mag only if you use filtered water or see spots.",
+    ripen:"Ease off feeding. Leftover soil food is normal, and yellowing lower leaves are fine now."}},
+  frog:{ name:"FoxFarm Happy Frog", about:"Lighter feed than Ocean Forest and gentler on young plants.", notes:{
+    germ:"Fine for sprouts in most cases. Keep it damp, not wet.",
+    seedling:"No feeding for the first 2–3 weeks.",
+    veg:"Its food runs out sooner. Start a grow feed at quarter to half strength after about 2–3 weeks."}},
+  living:{ name:"Living or super soil", about:"Compost-rich soil that feeds the plant by itself.", notes:{
+    germ:"Start the seed in a gentle mix, then transplant.",
+    veg:"Use plain water only, and keep the soil evenly damp so its microbes stay alive.",
+    flip:"Top-dress with compost and a dry bloom blend now, because it takes 2–3 weeks to work.",
+    flower:"Plain water or compost tea. Avoid strong bottled nutrients."}}
+};
